@@ -1,43 +1,8 @@
 [
   {
-    "id": "GitLab",
-    "name": "GitLab",
-    "url": "https://gitlab.com/zain-ahmed0"
-  },
-  {
-    "id": "Replit",
-    "name": "Replit",
-    "url": "https://replit.com/@zain-ahmed"
-  },
-  {
     "id": "Codecademy",
     "name": "Codecademy",
     "url": "https://www.codecademy.com/profiles/zain-ahmed"
-  },
-  {
-    "id": "Coursera",
-    "name": "Coursera",
-    "url": "https://www.coursera.org/learner/zain-ahmed"
-  },
-  {
-    "id": "freeCodeCamp",
-    "name": "freeCodeCamp",
-    "url": "https://www.freecodecamp.org/zain-ahmed"
-  },
-  {
-    "id": "Microsoft Learn",
-    "name": "Microsoft Learn",
-    "url": "https://learn.microsoft.com/en-gb/users/zain-ahmed"
-  },
-  {
-    "id": "edX",
-    "name": "edX",
-    "url": "https://profile.edx.org/u/zain-ahmed0"
-  },
-  {
-    "id": "Codewars",
-    "name": "Codewars",
-    "url": "https://www.codewars.com/users/zain-ahmed"
   },
   {
     "id": "Coderbyte",
@@ -45,9 +10,39 @@
     "url": "https://coderbyte.com/profile/zaina0"
   },
   {
+    "id": "Codewars",
+    "name": "Codewars",
+    "url": "https://www.codewars.com/users/zain-ahmed"
+  },
+  {
+    "id": "Coursera",
+    "name": "Coursera",
+    "url": "https://www.coursera.org/learner/zain-ahmed"
+  },
+  {
+    "id": "Credly",
+    "name": "Credly",
+    "url": "https://www.credly.com/users/zain-ahmed0/edit/badges/credly"
+  },
+  {
     "id": "Edabit",
     "name": "Edabit",
     "url": "https://edabit.com/user/dyEihaNaJFSJaiBk3"
+  },
+  {
+    "id": "edX",
+    "name": "edX",
+    "url": "https://profile.edx.org/u/zain-ahmed0"
+  },
+  {
+    "id": "freeCodeCamp",
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/zain-ahmed"
+  },
+  {
+    "id": "GitLab",
+    "name": "GitLab",
+    "url": "https://gitlab.com/zain-ahmed0"
   },
   {
     "id": "HackerRank",
@@ -60,9 +55,9 @@
     "url": "https://leetcode.com/u/zain-ahmed0"
   },
   {
-    "id": "Scratch",
-    "name": "Scratch",
-    "url": "https://scratch.mit.edu/users/zain-ahmed0/"
+    "id": "Luma",
+    "name": "Luma",
+    "url": "https://luma.com/user/usr-98NpzqYJrKxuUzD"
   },
   {
     "id": "Meetup",
@@ -70,13 +65,18 @@
     "url": "https://www.meetup.com/members/475735972/"
   },
   {
-    "id": "Luma",
-    "name": "Luma",
-    "url": "https://luma.com/user/usr-98NpzqYJrKxuUzD"
+    "id": "Microsoft Learn",
+    "name": "Microsoft Learn",
+    "url": "https://learn.microsoft.com/en-gb/users/zain-ahmed"
   },
   {
-    "id": "Credly",
-    "name": "Credly",
-    "url": "https://www.credly.com/users/zain-ahmed0/edit/badges/credly"
+    "id": "Replit",
+    "name": "Replit",
+    "url": "https://replit.com/@zain-ahmed"
+  },
+  {
+    "id": "Scratch",
+    "name": "Scratch",
+    "url": "https://scratch.mit.edu/users/zain-ahmed0/"
   }
 ]
